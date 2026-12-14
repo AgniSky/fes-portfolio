@@ -7,6 +7,10 @@
   font-family: Blinker;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 li {
   list-style: none;
 }
@@ -577,6 +581,7 @@ PROJECTS
   border-radius: 20px;
   box-shadow: 0 20px 60px 0 rgba(0, 0, 0, 0.45);
   overflow: hidden;
+  max-width: 100%;
   margin: 6rem;
 }
 
