@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skylar Zuhlsdorf</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/404183f23e.js" crossorigin="anonymous"></script>
+  <script src="index.js"></script>
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "wKY3Im10ziDbYCg1n",
+      });
+   })();
+</script>
+</head>
+<body>
+  
+  <section id="landing-page">
+    <nav>
+      <figure class="nav__logo--wrapper">
+        <img src="./assets/logo.png" alt="Logo" class="nav__logo">
+      </figure>
+      <ul class="nav__link--list">
+        <li class="nav__link">
+          <a href="#" class="nav__link--anchor link__hover-effect link__hover-effect--black" >About</a>
+        </li>
+        <li class="nav__link">
+          <a href="#" class="nav__link--anchor link__hover-effect link__hover-effect--black" >Projects</a>
+        </li>
+        <li class="nav__link">
+          <a href="#" onclick="toggleModal()" class="nav__link--anchor link__hover-effect link__hover-effect--black" >Contact</a>
+        <li class="nav__link" onclick="toggleContrast()">
+          <a href="#" class="nav__link--anchor link__hover-effect link__hover-effect--black" ><i class="fa-solid fa-circle-half-stroke click"></i></a>
+        </li>
+      </ul>
+    </nav>
+    <header>
+      <div class="vines__container">
+         <img src="./assets/vines.png" class="vines" alt="">
+      </div>
+      <div class="header">
+       
+        <div class="header__wrapper">
+        <div class="header__content">
+          
+          <h1 class="header__title">Hey</h1>
+          <h1 class="header__title">  <span class="sage">I'm Skylar.</span></h1>
+          <p class="header__para">I'm a <span class="sage">Frontend Software Engineer</span> with a passion for creating engaging web experiences.
+            <br> Here's bit more <span onclick="toggleModal()" class="sage click"><a href="#landing-page">about me.</a></span></br>
+          </p>
+          <ul class="social__link--list">
+            <li class="social__links click sage"><i class="fa-brands fa-linkedin-in"></i></li>
+            <li class="social__links click sage"><i class="fa-brands fa-github"></i></li>
+            <li class="social__links click sage"><i class="fa-regular fa-file-pdf"></i></li>
+          </ul>
+        </div>
+        <figure class="header__img--wrapper">
+            <img src="./assets/me.png" alt="Header Image" class="header__img">
+          </figure>
+      </div>
+    </header>
+    <button class="mail__btn click" onclick="toggleModal()"><a href="#landing-page"><i class="fa-solid fa-envelope"></i></a></button>
+    <a href="#projects" class="scroll">
+      <div class="scroll__icon click">
+      </div>
+    </a>
+    <div class="modal">
+      <div class="modal__half  modal__about">
+        <h3 class="modal__title">Here's a bit more about me.
+        </h3>
+        <h4 class="modal__subtitle">
+          Frontend Software Engineer
+        </h4>
+        <p class="modal__para">
+          I'm a 25 year old <span class="sage">frontend software engineer</span> from Minnesota. I have a strong passion for developing webisites with great <span class="sage">user experiences </span>and <span class="sage">problem solving.</span><br> I'm a quick learner and always ready to gain new skills from a team consisting of some of the most <span class="sage">talented</span> and <span class="sage">experienced</span> software engineers. 
+        </p>
+        <div class="modal__langs">
+          <figure class="modal__lang">
+            <img class="modal__lang--img" src="./assets/the-html5-logo-with-the-number-5-in-the-center-free-png.webp" alt="">
+            <span class="lang__title">HTML</span>
+          </figure>
+          <figure class="modal__lang">
+            <img class="modal__lang--img" src="./assets/the-css-logo-icon-free-png.webp" alt="">
+            <span class="lang__title">CSS</span>
+          </figure>
+          <figure class="modal__lang">
+            <img class="modal__lang--img" src="./assets/javascript-online-logo-for-website-0.png" alt="">
+            <span class="lang__title">JavaScript</span>
+          </figure>
+        </div>
+      </div>
+      <div class="modal__half modal__contact">
+        <i class="modal__exit fa-solid fa-xmark click" onclick="toggleModal()"></i>
+        <h3 class="modal__title modal__title--contact">Let's have a chat.</h3>
+        <h3 class="modal__subtitle modal__subtitle--contract">I'm currently open to new opportunities.</h3>
+        <form action="" id="contact__form" onsubmit="contact(event)">
+          <div class="form__item">
+            <label class="form__item--label">Name</label>
+            <input type="text" class="input" name="user_name" required></input>
+          </div>
+          <div class="form__item">
+            <label class="form__item--label">Email</label>
+            <input type="email" class="input" name="user_email" required></input>
+          </div>
+          <div class="form__item">
+            <label class="form__item--label">Message</label>
+            <textarea type="text" class="input" name="message" required></textarea>
+          </div>
+          <button id="contact__submit" class="form__submit">Send it my way</button>
+        </form>
+        <div class="modal__overlay modal__overlay--loading">
+          <i class="fa-solid fa-circle-notch"></i>
+        </div>
+        <div class="modal__overlay modal__overlay--success">
+          Thanks for the message! Looking forward to speaking with you!
+        </div>
+      </div>
+      
+    </div>
+  </section>
+  <section id="projects">
+    <div class="container">
+      <div class="row">
+        <h1 class="section__title">
+          Here are some of my <span class="sage">
+            projects
+          </span>
+        </h1>
+        <ul class="project__list">
+          <li class="projects">
+            <div class="project__wrapper">
+              <img src="./assets/blinker mockup.png" alt="projects" class="project__img">
+              <div class="project__wrapper--bg">
+
+             </div>
+              <div class="project__desc">
+                <h3 class="project__desc--title">
+                  Car Sales Projects
+                </h3>
+                <h4 class="project__desc--subtitle">
+                  HTML, CSS, JavaScript
+                </h4>
+                <p class="project__desc--para">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati praesentium quam rem alias repudiandae iure unde nam libero qui! Quasi praesentium consequuntur esse nam sapiente ea dolorum, ut incidunt expedita.
+                </p>
+                <div class="project__desc--links">
+                  <a href="#" class="project__desc--link"><i class="fa-brands fa-github click"></i></a>
+                  <a href="#" class="project__desc--link "><i class="fa-solid fa-link click"></i></a>
+                  
+                </div>
+              </div>
+            </div>
+            
+            <div class="project__wrapper">
+              <img src="./assets/blinker mockup.png" alt="projects" class="project__img">
+              <div class="project__wrapper--bg">
+
+             </div>
+              <div class="project__desc">
+                <h3 class="project__desc--title">
+                  Car Sales Projects
+                </h3>
+                <h4 class="project__desc--subtitle">
+                  HTML, CSS, JavaScript
+                </h4>
+                <p class="project__desc--para">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati praesentium quam rem alias repudiandae iure unde nam libero qui! Quasi praesentium consequuntur esse nam sapiente ea dolorum, ut incidunt expedita.
+                </p>
+                <div class="project__desc--links">
+                  <a href="#" class="project__desc--link"><i class="fa-brands fa-github click"></i></a>
+                  <a href="#" class="project__desc--link "><i class="fa-solid fa-link click"></i></a>
+                  
+                </div>
+              </div>
+            </div>
+            
+            <div class="project__wrapper">
+              <img src="./assets/blinker mockup.png" alt="projects" class="project__img">
+              <div class="project__wrapper--bg">
+
+             </div>
+              <div class="project__desc">
+                <h3 class="project__desc--title">
+                  Car Sales Projects
+                </h3>
+                <h4 class="project__desc--subtitle">
+                  HTML, CSS, JavaScript
+                </h4>
+                <p class="project__desc--para">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati praesentium quam rem alias repudiandae iure unde nam libero qui! Quasi praesentium consequuntur esse nam sapiente ea dolorum, ut incidunt expedita.
+                </p>
+                <div class="project__desc--links">
+                  <a href="#" class="project__desc--link"><i class="fa-brands fa-github click"></i></a>
+                  <a href="#" class="project__desc--link "><i class="fa-solid fa-link click"></i></a>
+                  
+                </div>
+              </div>
+            </div>
+            
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container">
+      <div class="row footer__row">
+        <figure>
+          <img class="footer__logo--img" src="./assets/logo.png" alt="">
+        </figure>
+        <div class="footer__social--list">
+          <a href="#" class="footer__social--link link__hover-effect link__hover-effect--white">GitHub</a>
+          <a href="#" class="footer__social--link link__hover-effect link__hover-effect--white">LinkedIn</a>
+          <a href="#" onclick="toggleModal()" class="footer__social--link link__hover-effect link__hover-effect--white">Contact</a>
+          <a href="#" class="footer__social--link link__hover-effect link__hover-effect--white">Resume</a>
+        </div>
+        <div class="footer__copyright">Copyright © 2026 Skylar Zuhlsdorf</div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
