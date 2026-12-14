@@ -572,7 +572,7 @@ PROJECTS
 .section__title {
   text-align: center;
   font-size: 40px;
-  margin-bottom: 60px;
+  
   font-family: Comic Neue;
 }
 
@@ -583,6 +583,7 @@ PROJECTS
   overflow: hidden;
   max-width: 100%;
   margin: 6rem;
+  margin-top: 0;
 }
 
 .project__img {
